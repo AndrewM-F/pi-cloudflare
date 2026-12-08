@@ -13,7 +13,7 @@
   ],
   "homepage": "https://github.com/AndrewM-F/pi-cloudflare#readme",
   "bugs": "https://github.com/AndrewM-F/pi-cloudflare/issues",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "AndrewM-F",
   "repository": {
     "type": "git",

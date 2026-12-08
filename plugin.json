@@ -9,7 +9,7 @@
   },
   "homepage": "https://github.com/AndrewM-F/pi-cloudflare#readme",
   "repository": "https://github.com/AndrewM-F/pi-cloudflare",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": [
     "cloudflare",
     "agent-plugin",
