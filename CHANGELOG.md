@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.20](https://github.com/AndrewM-F/pi-cloudflare/compare/pi-cloudflare-v0.11.19...pi-cloudflare-v0.11.20) (2026-12-08)
+
+
+### Documentation
+
+* add CITATION.cff and align NOTICE with LICENSE ([#133](https://github.com/AndrewM-F/pi-cloudflare/issues/133)) ([9fef2c0](https://github.com/AndrewM-F/pi-cloudflare/commit/9fef2c0868b282ee51213af5a50d6b3482e8e81d))
+
 ## [0.11.19](https://github.com/AndrewM-F/pi-cloudflare/compare/pi-cloudflare-v0.11.18...pi-cloudflare-v0.11.19) (2026-11-24)
 
 
