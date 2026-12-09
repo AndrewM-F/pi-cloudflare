@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.21](https://github.com/AndrewM-F/pi-cloudflare/compare/pi-cloudflare-v0.11.20...pi-cloudflare-v0.11.21) (2026-12-09)
+
+
+### Maintenance
+
+* retire the old handle and keep the community files where each forge reads them ([#135](https://github.com/AndrewM-F/pi-cloudflare/issues/135)) ([c680c5a](https://github.com/AndrewM-F/pi-cloudflare/commit/c680c5a93e6dc699205279ffd891fb5d51e4fe3f))
+
 ## [0.11.20](https://github.com/AndrewM-F/pi-cloudflare/compare/pi-cloudflare-v0.11.19...pi-cloudflare-v0.11.20) (2026-12-08)
 
 
